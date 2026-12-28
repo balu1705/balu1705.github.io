@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://balu1705.github.io/sitemap.xml
+Sitemap: https://balu1705.github.io/andreasstehmann-links/sitemap.xml
